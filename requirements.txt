@@ -1,4 +1,0 @@
-pandas==2.1.4
-matplotlib==3.10.9
-sklearn==1.6.1
-deephit
